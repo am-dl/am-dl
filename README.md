@@ -4,6 +4,8 @@ am-dl is a web app that you can host yourself. Paste an Apple Music link to save
 
 Downloads need a media service. [am-dl-webapi](https://github.com/am-dl/am-dl-webapi) is made for am-dl and works with all of these formats.
 
+For any help, join our discord: https://discord.com/invite/RQFt3y8dYj
+
 > [!NOTE]
 > **Apple Lossless** and **Radio Episodes** are not included yet in Open Build 0.0.1, but support for both is planned.
 >
