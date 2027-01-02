@@ -1,0 +1,11 @@
+# for running the site as a Worker. wrangler.toml is for Pages.
+# npm run build, then npm run deploy:worker
+name = "am-dl"
+main = "adapters/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"

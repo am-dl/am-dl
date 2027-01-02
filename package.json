@@ -1,0 +1,33 @@
+{
+    "name": "am-dl",
+    "version": "0.0.1",
+    "license": "GPL-3.0-only",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "wrangler pages dev dist",
+        "setup": "node scripts/setup.mjs",
+        "deploy": "node scripts/deploy.mjs",
+        "dev:worker": "wrangler dev -c wrangler.worker.toml",
+        "deploy:worker": "wrangler deploy -c wrangler.worker.toml",
+        "start:node": "node adapters/node.js",
+        "start:deno": "deno run --allow-net --allow-env adapters/deno.js",
+        "start:bun": "bun adapters/bun.js"
+    },
+    "dependencies": {
+        "ipaddr.js": "2.5.0",
+        "mp4processor": "github:am-dl/mp4processor#1f8396838aac328f6bdf707ad383167ca01d960f",
+        "subtitlejs": "github:am-dl/subtitlejs#aac28d5087a9f98354f3f88c1e899a37b8f1bf92",
+        "undici": "6.29.2"
+    },
+    "devDependencies": {
+        "@ffmpeg/core": "0.8.5",
+        "mp4decrypt-wasm": "github:am-dl/mp4decrypt-wasm#528e780b522de78bb662c3b81887f775e54bf5b8",
+        "vite": "^7.3.1",
+        "wrangler": "^4.177.0"
+    },
+    "overrides": {
+        "ws": "^8.23.4"
+    }
+}
